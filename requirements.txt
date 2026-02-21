@@ -1,0 +1,45 @@
+# Core ML framework
+torch>=2.1
+
+# Hugging Face ecosystem
+transformers>=4.44
+peft>=0.12
+trl>=0.10
+accelerate>=0.33
+datasets>=2.21
+bitsandbytes>=0.43
+
+# Evaluation
+easse
+bert_score>=0.3.13
+
+# NLP / Rule-based safety net
+spacy>=3.7
+textstat>=0.7
+
+# Coreference resolution (document-level)
+coreferee
+
+# Inference serving
+vllm>=0.5
+
+# Sentence embeddings (contrastive learning)
+sentence-transformers>=3.0
+
+# Utilities
+numpy
+scipy
+matplotlib
+pandas
+pyyaml
+tqdm
+
+# API server
+fastapi
+uvicorn
+
+# Monitoring
+prometheus_client
+
+# Inter-annotator agreement
+krippendorff
